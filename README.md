@@ -49,42 +49,11 @@ PM_Dataset_Plus/
     └── test/
 ```
 
-## Citation
-
-If you use this dataset in your research, please cite our paper:
-
-```bibtex
-@article{li2025rubberformer,
-  title={Rubberformer: A New Rubber Tree Powdery Mildew Detection Framework based on Transformer},
-  author={Li, Yuheng and Zhu, Jiazheng and Zhu, Xilong and Zhou, Lijuan and Zhang, Yu and Chen, Qian},
-  journal={},
-  year={2025}
-}
-```
-
-## Related Work
-
-This dataset is an extension of the original PM-Dataset:
-
-```bibtex
-@article{li2024pm,
-  title={PM-YOLO: A New Rubber Tree Powdery Mildew Detection Method},
-  author={Li, Yuheng and others},
-  year={2024}
-}
-```
 
 ## License
 
 This dataset is released for academic research purposes only. For commercial use, please contact the authors.
 
-## Contact
-
-- **Lijuan Zhou** (Corresponding Author): zhoulijuan@hainanu.edu.cn
-- **Yu Zhang** (Corresponding Author): yuzhang_rain@163.com
-- **Qian Chen** (Corresponding Author): chen_c@hainanu.edu.cn
-
-## Acknowledgments
 
 This work was supported by:
 - National Key R&D Program of China (2024YFD1400600)
