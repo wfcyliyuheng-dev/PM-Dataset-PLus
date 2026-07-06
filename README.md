@@ -29,11 +29,11 @@ Images were acquired from two distinct settings:
 - Mobile devices (iPhone 13)
 - 4G-enabled remote monitoring cameras
 
-## Download
+## Access
 
-**Baidu Netdisk**:
-- Link: [https://pan.baidu.com/s/17HrLp9_QzVaTo3GIYVeweQ?pwd=jtk3](https://pan.baidu.com/s/17HrLp9_QzVaTo3GIYVeweQ?pwd=jtk3)
-- Password: `jtk3`
+For academic research purposes, the dataset can be obtained from the corresponding author upon reasonable request. Please contact:
+
+Corresponding Author Email: wfyliyuheng@163.com
 
 ## Dataset Structure
 
@@ -54,8 +54,3 @@ PM_Dataset_Plus/
 
 This dataset is released for academic research purposes only. For commercial use, please contact the authors.
 
-
-This work was supported by:
-- National Key R&D Program of China (2024YFD1400600)
-- National Natural Science Foundation of China (32460644)
-- Hainan Provincial Science and Technology Talent Innovation Project (KJRC2023C43)
